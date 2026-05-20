@@ -1,0 +1,14 @@
+{% extends "library/base.html" %}
+
+{% block title %}Головна{% endblock %}
+
+{% block content %}
+<h2>Головна сторінка</h2>
+<p>Вебзастосунок для керування бібліотекою. Лабораторна робота №4 — Django.</p>
+
+<ul>
+    <li>Книг у каталозі: <strong>{{ total_books }}</strong></li>
+    <li>Авторів: <strong>{{ total_authors }}</strong></li>
+    <li>Активних позик: <strong>{{ total_loans }}</strong></li>
+</ul>
+{% endblock %}

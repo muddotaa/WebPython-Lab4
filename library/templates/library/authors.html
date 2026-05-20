@@ -1,0 +1,27 @@
+{% extends "library/base.html" %}
+
+{% block title %}Автори{% endblock %}
+
+{% block content %}
+<h2>Автори</h2>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Ім'я</th>
+            <th>Країна</th>
+            <th>Рік народження</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for author in authors %}
+        <tr>
+            <td>{{ author.id }}</td>
+            <td>{{ author.full_name }}</td>
+            <td>{{ author.country }}</td>
+            <td>{{ author.birth_year }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

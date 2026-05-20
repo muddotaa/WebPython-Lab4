@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Бібліотека{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        nav a { margin-right: 10px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+<h1>Бібліотека</h1>
+<nav>
+    <a href="{% url 'home' %}">Головна</a>
+    <a href="{% url 'book_list' %}">Книги</a>
+    <a href="{% url 'author_list' %}">Автори</a>
+    <a href="{% url 'loan_list' %}">Позики</a>
+</nav>
+<hr>
+{% block content %}{% endblock %}
+</body>
+</html>
